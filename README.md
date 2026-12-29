@@ -4,7 +4,7 @@ Zero-seat-fee Clay waterfall alternative using PeopleSearch.im prepaid API credi
 
 - **Developer API & Keys:** https://peoplesearch.im/developers
 - **Remote MCP Server:** `https://peoplesearch.im/api/mcp` (Official MCP Registry: `im.peoplesearch/email-finder`)
-- **Prepaid Credit Packs (no subscription, never expire, misses refunded):** $19 Starter (500 cr) / $50 Scale (1,800 cr) / $150 Agency (5,600 cr) / $299 Enterprise Bulk (11,000 cr) at https://peoplesearch.im/pricing
+- **Prepaid Credit Packs (no subscription, valid for 12 months, misses refunded):** $19 Starter (500 cr) / $50 Scale (1,800 cr) / $150 Agency (5,600 cr) / $299 Enterprise Bulk (11,000 cr) at https://peoplesearch.im/pricing
 
 ## Included file
 - `waterfall.mjs`
